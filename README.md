@@ -353,12 +353,16 @@ for where we're sharing this and how you can help spread the word.
 
 ## Contributors
 
+Thanks to everyone testing and contributing 🙏
+
+[![Contributors](https://img.shields.io/github/contributors/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition)](https://github.com/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition/graphs/contributors)
 <a href="https://github.com/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=patilakshay111/RetrieverOS-hybrid-RAG-lite-edition" />
+  <img src="https://contrib.rocks/image?repo=patilakshay111/RetrieverOS-hybrid-RAG-lite-edition" alt="Contributors" />
 </a>
 
 ## ⭐ Star History
 
 Give it a ⭐ — it helps others find it.
 
-[![Star History](https://api.star-history.com/svg?repos=patilakshay111/RetrieverOS-hybrid-RAG-lite-edition&type=Date)](https://star-history.com/#patilakshay111/RetrieverOS-hybrid-RAG-lite-edition&Date)
+[![Stars](https://img.shields.io/github/stars/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition?style=social)](https://github.com/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition/stargazers)
+[![Star History Chart](https://api.star-history.com/svg?repos=patilakshay111/RetrieverOS-hybrid-RAG-lite-edition&type=Date)](https://star-history.com/#patilakshay111/RetrieverOS-hybrid-RAG-lite-edition&Date)
