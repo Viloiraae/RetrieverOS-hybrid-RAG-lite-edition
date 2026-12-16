@@ -343,8 +343,22 @@ or open a tester-feedback issue — small PRs welcome.
 
 ## Contributing
 
-Testers and contributors wanted — see [CONTRIBUTING.md](CONTRIBUTING.md) for
+Testers and contributors wanted — pick one from [good first issues](https://github.com/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) — we respond within 24h.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for
 setup (Python 3.11+ + Node 24), offline tests (`python -m pytest`,
 `npm --prefix web test`), and PR checklist. Please star the repo if you try
 it — it helps others find it. See [docs/LAUNCH_KIT.md](docs/LAUNCH_KIT.md)
 for where we're sharing this and how you can help spread the word.
+
+## Contributors
+
+<a href="https://github.com/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=patilakshay111/RetrieverOS-hybrid-RAG-lite-edition" />
+</a>
+
+## ⭐ Star History
+
+Give it a ⭐ — it helps others find it.
+
+[![Star History](https://api.star-history.com/svg?repos=patilakshay111/RetrieverOS-hybrid-RAG-lite-edition&type=Date)](https://star-history.com/#patilakshay111/RetrieverOS-hybrid-RAG-lite-edition&Date)
