@@ -15,6 +15,8 @@ Dashboard: http://localhost:5173 (Chat · Documents · API Key) — API: http://
 
 ## Demo — real session, real documents
 
+![Demo: ask your documents, get cited answers](docs/demo.gif)
+
 | Sign in | API key |
 | :---: | :---: |
 | <img alt="Sign in with your provider key" src="https://github.com/user-attachments/assets/88b4de66-bceb-4998-9de6-b8797f14a40b" /> | <img alt="Add provider keys under API Key" src="https://github.com/user-attachments/assets/632ff58a-be13-468d-8ce0-933133910bee" /> |
