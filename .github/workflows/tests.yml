@@ -46,10 +46,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate Compose configuration
+      - name: Validate full Compose configuration
         run: docker compose --env-file .env.example config --quiet
-      - name: Build application images
-        run: docker compose --env-file .env.example build api dashboard
+      - name: Validate Lite Compose configuration
+        run: docker compose -f docker-compose.lite.yml --env-file .env.lite.example config --quiet
+      - name: Build Lite application images
+        run: docker compose -f docker-compose.lite.yml --env-file .env.lite.example build api dashboard
         
   shell-scripts-smoke:
     runs-on: ubuntu-latest
